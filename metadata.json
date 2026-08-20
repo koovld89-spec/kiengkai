@@ -1,0 +1,6 @@
+{
+  "name": "Arch AI Studio",
+  "description": "Precision architectural AI studio combining generative visual drafting, parametric CAD schematics, architectural lock controls, and AI structural analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

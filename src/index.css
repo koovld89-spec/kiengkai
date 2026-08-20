@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    
+    --color-surface: #f8f9fa;
+    --color-surface-container: #edeeef;
+    --color-surface-container-high: #e7e8e9;
+    --color-on-surface: #191c1d;
+    --color-on-surface-variant: #43474c;
+    --color-primary: #162839;
+    --color-primary-container: #2c3e50;
+    --color-secondary: #006397;
+    --color-secondary-container: #5cb8fd;
+    --color-amber-accent: #dc9a00;
+    --color-amber-dim: #ffba38;
+    --color-outline: #c4c6cd;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Technical Monospace & Caps */
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.data-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.label-caps {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Hairline borders & Blueprint Grids */
+.border-hairline {
+  border-width: 1px;
+}
+
+.border-hairline-subtle {
+  border-color: rgba(196, 198, 205, 0.6);
+}
+
+.bg-blueprint-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(22, 40, 57, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 40, 57, 0.04) 1px, transparent 1px);
+}
+
+.bg-blueprint-dark {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(22, 40, 57, 0.15) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* CAD Crosshair Cursor */
+.cursor-crosshair-cad {
+  cursor: crosshair;
+}
+
+/* Glassmorphic Technical Overlay */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-panel-dark {
+  background: rgba(22, 40, 57, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Custom technical scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4c6cd;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #74777d;
+}
+
